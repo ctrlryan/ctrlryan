@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ryanrodriguesz/"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="https://ambtsc.com"><img src="./assets/ambitious.svg" height="40" alt="Ambitious"></a>
+  <a href="https://www.linkedin.com/in/ryanrodriguesz/"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>
 </p>
 
 ---
